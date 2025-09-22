@@ -68,3 +68,29 @@ form {
   border-bottom: 0.5px solid var(--cor-cinza-texto);
   font-size: 13px;
 }
+
+.box-input .input label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.75px;
+  color: var(--cor-cinza-texto);
+}
+.box-input .input input {
+  display: block;
+  width: 100%;
+  height: 60px;
+  background-color: #f4f4f4;
+  padding: 0 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  letter-spacing: 0.75px;
+  color: #666;
+  margin-top: 5px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
