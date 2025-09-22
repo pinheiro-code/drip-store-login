@@ -11,11 +11,13 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 html,
 body {
   height: 100%;
   font-family: "Inter", sans-serif;
 }
+
 a {
   text-decoration: none;
   color: inherit;
@@ -31,6 +33,7 @@ header {
     align-items: center;
     gap: 4.5px;
   }
+
   span {
     font-size: 20px;
     font-weight: 600;
@@ -42,6 +45,7 @@ main {
   background: linear-gradient(#b5b6f2, #efefff);
   padding: 63px 0 80px;
 }
+
 form {
   width: 315px;
   height: 572px;
@@ -55,14 +59,16 @@ form {
   line-height: 34px;
   text-align: center;
   letter-spacing: 2px;
-  color: #1f1fff;
+  color: #000000;
 }
+
 .text p {
   font-size: 14px;
   text-align: center;
   line-height: 24px;
   color: var(--cor-cinza-texto);
 }
+
 .text a {
   color: var(--cor-cinza-texto);
   border-bottom: 0.5px solid var(--cor-cinza-texto);
@@ -77,6 +83,7 @@ form {
   letter-spacing: 0.75px;
   color: var(--cor-cinza-texto);
 }
+
 .box-input .input input {
   display: block;
   width: 100%;
@@ -88,7 +95,13 @@ form {
   letter-spacing: 0.75px;
   color: #666;
   margin-top: 5px;
+  border: none;
 }
+
+.box-input {
+  gap: 10px;
+}
+
 form {
   display: flex;
   flex-direction: column;
