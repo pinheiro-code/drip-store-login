@@ -37,3 +37,15 @@ header {
     color: var(--cor-destaque);
   }
 }
+
+main {
+  background: linear-gradient(#b5b6f2, #efefff);
+  padding: 63px 0 80px;
+}
+form {
+  width: 315px;
+  height: 572px;
+  margin: auto;
+  background-color: var(--cor-branca);
+  padding: 30px;
+}
